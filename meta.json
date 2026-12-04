@@ -1,0 +1,486 @@
+{
+ "id": "w026",
+ "repo": "kohotanhi",
+ "repository": "https://github.com/boku-kai/kohotanhi",
+ "title": "皇甫誕碑",
+ "writer": "欧陽詢",
+ "script": "楷書",
+ "era": "唐",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%8B%E6%8B%93_%E7%9A%87%E7%94%AB%E8%AA%95%E7%A2%9108.tif",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/1/11/%E5%AE%8B%E6%8B%93_%E7%9A%87%E7%94%AB%E8%AA%95%E7%A2%9108.tif",
+   "width": 4678,
+   "height": 3770,
+   "license": "Public domain",
+   "artist": "",
+   "credit": "115.com",
+   "description": "",
+   "date": "Song dynasty拓"
+  },
+  {
+   "file": "images/02.jpg",
+   "thumb": "thumbs/02.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%8B%E6%8B%93_%E7%9A%87%E7%94%AB%E8%AA%95%E7%A2%9114.tif",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/1/12/%E5%AE%8B%E6%8B%93_%E7%9A%87%E7%94%AB%E8%AA%95%E7%A2%9114.tif",
+   "width": 4730,
+   "height": 3774,
+   "license": "Public domain",
+   "artist": "",
+   "credit": "115.com",
+   "description": "",
+   "date": "Song dynasty拓"
+  },
+  {
+   "file": "images/03.jpg",
+   "thumb": "thumbs/03.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%8B%E6%8B%93_%E7%9A%87%E7%94%AB%E8%AA%95%E7%A2%9114.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/4/44/%E5%AE%8B%E6%8B%93_%E7%9A%87%E7%94%AB%E8%AA%95%E7%A2%9114.jpg",
+   "width": 4730,
+   "height": 3774,
+   "license": "Public domain",
+   "artist": "",
+   "credit": "115.com",
+   "description": "",
+   "date": "Song dynasty拓"
+  },
+  {
+   "file": "images/04.jpg",
+   "thumb": "thumbs/04.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%8B%E6%8B%93_%E7%9A%87%E7%94%AB%E8%AA%95%E7%A2%9101.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/7/7f/%E5%AE%8B%E6%8B%93_%E7%9A%87%E7%94%AB%E8%AA%95%E7%A2%9101.jpg",
+   "width": 4786,
+   "height": 3766,
+   "license": "Public domain",
+   "artist": "",
+   "credit": "115.com",
+   "description": "",
+   "date": "Song dynasty拓"
+  },
+  {
+   "file": "images/05.jpg",
+   "thumb": "thumbs/05.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%8B%E6%8B%93_%E7%9A%87%E7%94%AB%E8%AA%95%E7%A2%9111.tif",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/7/71/%E5%AE%8B%E6%8B%93_%E7%9A%87%E7%94%AB%E8%AA%95%E7%A2%9111.tif",
+   "width": 4582,
+   "height": 3746,
+   "license": "Public domain",
+   "artist": "",
+   "credit": "115.com",
+   "description": "",
+   "date": "Song dynasty拓"
+  },
+  {
+   "file": "images/06.jpg",
+   "thumb": "thumbs/06.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%8B%E6%8B%93_%E7%9A%87%E7%94%AB%E8%AA%95%E7%A2%9107.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/0/0c/%E5%AE%8B%E6%8B%93_%E7%9A%87%E7%94%AB%E8%AA%95%E7%A2%9107.jpg",
+   "width": 4714,
+   "height": 3814,
+   "license": "Public domain",
+   "artist": "",
+   "credit": "115.com",
+   "description": "",
+   "date": "Song dynasty拓"
+  },
+  {
+   "file": "images/07.jpg",
+   "thumb": "thumbs/07.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%8B%E6%8B%93_%E7%9A%87%E7%94%AB%E8%AA%95%E7%A2%9103.tif",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/a/a6/%E5%AE%8B%E6%8B%93_%E7%9A%87%E7%94%AB%E8%AA%95%E7%A2%9103.tif",
+   "width": 4730,
+   "height": 3806,
+   "license": "Public domain",
+   "artist": "",
+   "credit": "115.com",
+   "description": "",
+   "date": "Song dynasty拓"
+  },
+  {
+   "file": "images/08.jpg",
+   "thumb": "thumbs/08.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%8B%E6%8B%93_%E7%9A%87%E7%94%AB%E8%AA%95%E7%A2%9105.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/a/ad/%E5%AE%8B%E6%8B%93_%E7%9A%87%E7%94%AB%E8%AA%95%E7%A2%9105.jpg",
+   "width": 4770,
+   "height": 3790,
+   "license": "Public domain",
+   "artist": "",
+   "credit": "115.com",
+   "description": "",
+   "date": "Song dynasty拓"
+  }
+ ],
+ "books": [
+  {
+   "dir": "ndl/852307",
+   "title": "皇甫府君碑",
+   "year": 1881,
+   "source": "https://dl.ndl.go.jp/pid/852307",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852307/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/852307/images/001.jpg",
+     "thumb": "ndl/852307/thumbs/001.jpg",
+     "frame": 1,
+     "original": "https://dl.ndl.go.jp/api/iiif/852307/R0000001",
+     "width": 3499,
+     "height": 3240,
+     "rect": [
+      217,
+      108,
+      3118,
+      3037
+     ]
+    },
+    {
+     "file": "ndl/852307/images/002.jpg",
+     "thumb": "ndl/852307/thumbs/002.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/852307/R0000002",
+     "width": 3499,
+     "height": 3240,
+     "rect": [
+      210,
+      112,
+      3076,
+      3034
+     ]
+    },
+    {
+     "file": "ndl/852307/images/003.jpg",
+     "thumb": "ndl/852307/thumbs/003.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/852307/R0000003",
+     "width": 3499,
+     "height": 3240,
+     "rect": [
+      234,
+      108,
+      3135,
+      3037
+     ]
+    },
+    {
+     "file": "ndl/852307/images/004.jpg",
+     "thumb": "ndl/852307/thumbs/004.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/852307/R0000004",
+     "width": 3499,
+     "height": 3240,
+     "rect": [
+      220,
+      105,
+      3121,
+      3037
+     ]
+    },
+    {
+     "file": "ndl/852307/images/005.jpg",
+     "thumb": "ndl/852307/thumbs/005.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/852307/R0000005",
+     "width": 3499,
+     "height": 3240,
+     "rect": [
+      217,
+      122,
+      3072,
+      3034
+     ]
+    },
+    {
+     "file": "ndl/852307/images/006.jpg",
+     "thumb": "ndl/852307/thumbs/006.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/852307/R0000006",
+     "width": 3499,
+     "height": 3240,
+     "rect": [
+      248,
+      126,
+      3146,
+      3037
+     ]
+    },
+    {
+     "file": "ndl/852307/images/007.jpg",
+     "thumb": "ndl/852307/thumbs/007.jpg",
+     "frame": 7,
+     "original": "https://dl.ndl.go.jp/api/iiif/852307/R0000007",
+     "width": 3499,
+     "height": 3240,
+     "rect": [
+      217,
+      108,
+      3118,
+      3034
+     ]
+    },
+    {
+     "file": "ndl/852307/images/008.jpg",
+     "thumb": "ndl/852307/thumbs/008.jpg",
+     "frame": 8,
+     "original": "https://dl.ndl.go.jp/api/iiif/852307/R0000008",
+     "width": 3499,
+     "height": 3240,
+     "rect": [
+      210,
+      108,
+      3072,
+      3037
+     ]
+    },
+    {
+     "file": "ndl/852307/images/009.jpg",
+     "thumb": "ndl/852307/thumbs/009.jpg",
+     "frame": 9,
+     "original": "https://dl.ndl.go.jp/api/iiif/852307/R0000009",
+     "width": 3499,
+     "height": 3240,
+     "rect": [
+      234,
+      84,
+      3139,
+      3037
+     ]
+    },
+    {
+     "file": "ndl/852307/images/010.jpg",
+     "thumb": "ndl/852307/thumbs/010.jpg",
+     "frame": 10,
+     "original": "https://dl.ndl.go.jp/api/iiif/852307/R0000010",
+     "width": 3499,
+     "height": 3240,
+     "rect": [
+      220,
+      108,
+      3118,
+      3041
+     ]
+    },
+    {
+     "file": "ndl/852307/images/011.jpg",
+     "thumb": "ndl/852307/thumbs/011.jpg",
+     "frame": 11,
+     "original": "https://dl.ndl.go.jp/api/iiif/852307/R0000011",
+     "width": 3499,
+     "height": 3240,
+     "rect": [
+      217,
+      105,
+      3069,
+      3041
+     ]
+    },
+    {
+     "file": "ndl/852307/images/012.jpg",
+     "thumb": "ndl/852307/thumbs/012.jpg",
+     "frame": 12,
+     "original": "https://dl.ndl.go.jp/api/iiif/852307/R0000012",
+     "width": 3499,
+     "height": 3240,
+     "rect": [
+      227,
+      91,
+      3139,
+      3034
+     ]
+    },
+    {
+     "file": "ndl/852307/images/013.jpg",
+     "thumb": "ndl/852307/thumbs/013.jpg",
+     "frame": 13,
+     "original": "https://dl.ndl.go.jp/api/iiif/852307/R0000013",
+     "width": 3499,
+     "height": 3240,
+     "rect": [
+      234,
+      105,
+      3107,
+      3034
+     ]
+    },
+    {
+     "file": "ndl/852307/images/014.jpg",
+     "thumb": "ndl/852307/thumbs/014.jpg",
+     "frame": 14,
+     "original": "https://dl.ndl.go.jp/api/iiif/852307/R0000014",
+     "width": 3499,
+     "height": 3240,
+     "rect": [
+      220,
+      136,
+      3069,
+      3006
+     ]
+    },
+    {
+     "file": "ndl/852307/images/015.jpg",
+     "thumb": "ndl/852307/thumbs/015.jpg",
+     "frame": 15,
+     "original": "https://dl.ndl.go.jp/api/iiif/852307/R0000015",
+     "width": 3499,
+     "height": 3240,
+     "rect": [
+      245,
+      94,
+      3139,
+      3034
+     ]
+    },
+    {
+     "file": "ndl/852307/images/016.jpg",
+     "thumb": "ndl/852307/thumbs/016.jpg",
+     "frame": 16,
+     "original": "https://dl.ndl.go.jp/api/iiif/852307/R0000016",
+     "width": 3499,
+     "height": 3240,
+     "rect": [
+      227,
+      105,
+      3114,
+      3034
+     ]
+    },
+    {
+     "file": "ndl/852307/images/017.jpg",
+     "thumb": "ndl/852307/thumbs/017.jpg",
+     "frame": 17,
+     "original": "https://dl.ndl.go.jp/api/iiif/852307/R0000017",
+     "width": 3499,
+     "height": 3240,
+     "rect": [
+      238,
+      122,
+      3062,
+      3037
+     ]
+    },
+    {
+     "file": "ndl/852307/images/018.jpg",
+     "thumb": "ndl/852307/thumbs/018.jpg",
+     "frame": 18,
+     "original": "https://dl.ndl.go.jp/api/iiif/852307/R0000018",
+     "width": 3499,
+     "height": 3240,
+     "rect": [
+      248,
+      91,
+      3128,
+      3037
+     ]
+    },
+    {
+     "file": "ndl/852307/images/019.jpg",
+     "thumb": "ndl/852307/thumbs/019.jpg",
+     "frame": 19,
+     "original": "https://dl.ndl.go.jp/api/iiif/852307/R0000019",
+     "width": 3499,
+     "height": 3240,
+     "rect": [
+      248,
+      122,
+      3111,
+      3037
+     ]
+    },
+    {
+     "file": "ndl/852307/images/020.jpg",
+     "thumb": "ndl/852307/thumbs/020.jpg",
+     "frame": 20,
+     "original": "https://dl.ndl.go.jp/api/iiif/852307/R0000020",
+     "width": 3499,
+     "height": 3240,
+     "rect": [
+      227,
+      105,
+      3069,
+      3037
+     ]
+    },
+    {
+     "file": "ndl/852307/images/021.jpg",
+     "thumb": "ndl/852307/thumbs/021.jpg",
+     "frame": 21,
+     "original": "https://dl.ndl.go.jp/api/iiif/852307/R0000021",
+     "width": 3499,
+     "height": 3240,
+     "rect": [
+      248,
+      87,
+      3128,
+      3037
+     ]
+    },
+    {
+     "file": "ndl/852307/images/022.jpg",
+     "thumb": "ndl/852307/thumbs/022.jpg",
+     "frame": 22,
+     "original": "https://dl.ndl.go.jp/api/iiif/852307/R0000022",
+     "width": 3499,
+     "height": 3240,
+     "rect": [
+      224,
+      84,
+      3104,
+      3037
+     ]
+    },
+    {
+     "file": "ndl/852307/images/023.jpg",
+     "thumb": "ndl/852307/thumbs/023.jpg",
+     "frame": 23,
+     "original": "https://dl.ndl.go.jp/api/iiif/852307/R0000023",
+     "width": 3499,
+     "height": 3240,
+     "rect": [
+      238,
+      98,
+      3051,
+      3037
+     ]
+    },
+    {
+     "file": "ndl/852307/images/024.jpg",
+     "thumb": "ndl/852307/thumbs/024.jpg",
+     "frame": 24,
+     "original": "https://dl.ndl.go.jp/api/iiif/852307/R0000024",
+     "width": 3499,
+     "height": 3240,
+     "rect": [
+      346,
+      87,
+      3034,
+      3030
+     ]
+    }
+   ]
+  }
+ ],
+ "glyphs": {
+  "index": "glyphs/glyphs.json",
+  "count": 1189,
+  "books": [
+   {
+    "book": "皇甫誕碑 (1881 年の刊本)",
+    "year": "1881",
+    "source": "https://dl.ndl.go.jp/pid/852307",
+    "holder": "国立国会図書館",
+    "count": 1189,
+    "scripts": {
+     "楷書": 1189
+    }
+   }
+  ]
+ }
+}
